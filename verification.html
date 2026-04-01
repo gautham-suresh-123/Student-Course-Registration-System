@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Verify your enrollment for a course on CourseHub">
+    <title>Verification — CourseHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-page">
+    <div class="glass-card">
+
+        <div class="brand">
+            <div class="brand-icon">🛡️</div>
+            <h1>Verification</h1>
+            <p>Confirm your identity to complete enrollment</p>
+        </div>
+
+        <form id="verifyForm">
+            <div class="form-group">
+                <label>Full Name</label>
+                <div class="input-wrapper">
+                    <span class="input-icon">👤</span>
+                    <input id="v_name" placeholder="Your full name" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Roll Number</label>
+                <div class="input-wrapper">
+                    <span class="input-icon">🪪</span>
+                    <input id="rollno" placeholder="Roll Number" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Year of Study</label>
+                <div class="input-wrapper">
+                    <span class="input-icon">📅</span>
+                    <select id="year">
+                        <option value="1">1st Year</option>
+                        <option value="2">2nd Year</option>
+                        <option value="3">3rd Year</option>
+                        <option value="4">4th Year</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Class / Section</label>
+                <div class="input-wrapper">
+                    <span class="input-icon">🏷️</span>
+                    <input id="v_class" placeholder="Class / Section" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                <span>Confirm Enrollment</span>
+                <span>✓</span>
+            </button>
+        </form>
+
+        <div class="auth-footer">
+            <a href="dashboard.html">← Back to courses</a>
+        </div>
+
+    </div>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+<script src="script.js"></script>
+</body>
+</html>

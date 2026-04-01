@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse and enroll in available courses on CourseHub">
+    <title>Dashboard — CourseHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-page">
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <div class="nav-icon">🎓</div>
+            <span>CourseHub</span>
+        </div>
+        <div class="navbar-actions">
+            <span class="student-badge" id="studentBadge">👤 Student</span>
+            <button class="btn btn-danger" onclick="logout()">Sign Out</button>
+        </div>
+    </nav>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="dashboard-content">
+
+        <!-- Stats Row -->
+        <div class="stats-row">
+            <div class="stat-card">
+                <div class="stat-icon purple">📚</div>
+                <div class="stat-info">
+                    <p>Available Courses</p>
+                    <h3 id="statTotal">—</h3>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon pink">🎯</div>
+                <div class="stat-info">
+                    <p>Registrations Open</p>
+                    <h3 id="statOpen">—</h3>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon blue">⭐</div>
+                <div class="stat-info">
+                    <p>Total Credits</p>
+                    <h3 id="statCredits">—</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- Courses Section -->
+        <div class="section-header">
+            <div>
+                <h2>Available Courses</h2>
+                <p>Click Register to enroll in a course</p>
+            </div>
+        </div>
+
+        <div id="courses">
+            <div class="loading">
+                <div class="spinner"></div>
+                Loading courses…
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+<script src="script.js"></script>
+</body>
+</html>
